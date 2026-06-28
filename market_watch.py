@@ -226,6 +226,10 @@ def _parse_batched(text):
     for i in range(1, len(parts) - 1, 2):
         name = parts[i].strip()
         body = parts[i + 1].strip()
+        # Geminiが「銘柄名（カテゴリ）」等を付けることがあるので銘柄名部分だけに正規化
+        for sep in ("（", "(", "　", " ", ":", "："):
+            if sep in name:
+                name = name.split(sep, 1)[0].strip()
         if name:
             result[name] = body
     return result
