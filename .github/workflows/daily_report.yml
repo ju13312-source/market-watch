@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: '0 2 * * *'   # 毎日 11:00 JST (= 02:00 UTC)
   workflow_dispatch:        # GitHubの画面から手動実行も可能
+  push:
+    branches: [master]      # （初回登録・動作確認用。確認後に削除予定）
 
 # GitHub Pages へデプロイするための権限
 permissions:
