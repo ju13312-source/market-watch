@@ -1,0 +1,16 @@
+token.json
+credentials.json
+report.html
+.env
+__pycache__/
+*.pyc
+test_symbols.py
+test2.py
+test_tv.py
+test_tv2.py
+test_tv3.py
+dryrun_test.py
+fetch_only.py
+rows_cache.json
+preview_render.py
+q.py
