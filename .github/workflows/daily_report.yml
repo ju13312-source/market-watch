@@ -2,9 +2,7 @@ name: マーケット・ウォッチ（Pages公開）
 
 on:
   schedule:
-    - cron: '0 22 * * *'  # 07:00 JST（前日の米国市場クローズ後）
-    - cron: '0 7 * * *'   # 16:00 JST（東京市場クローズ後）
-    - cron: '0 14 * * *'  # 23:00 JST（米国市場オープン後の初動）
+    - cron: '0 * * * *'   # 毎時0分（JST毎時、1時間ごと）
   workflow_dispatch:        # GitHubの画面から手動実行も可能
 
 # GitHub Pages へデプロイするための権限
